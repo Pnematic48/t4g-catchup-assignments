@@ -1,0 +1,24 @@
+a. -rwxr-xr---
+   owner = can read,write & execute
+   group = can read & execute
+   others= only read
+b. drwxrwx---
+  the d stands for directory
+   owner =  can read,write & execute
+   group = can read,write & execute
+   others = no permissions
+
+c. -rw-r--r--
+  owner = can read,write 
+  group = can only read
+  others = can only read
+
+d. chmod 750 file
+   owner = can read,write & execute
+   group = can read & execute
+   others = no permission
+
+e. chmod 600 file
+   owner = can read & write
+   group = no permission
+   others = no permissions 
