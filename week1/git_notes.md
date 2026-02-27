@@ -11,4 +11,19 @@ Git conflict are resolved firstly by
   or incoming changes or both changes.
 
 3.stage and commit the resolution
-  if the markers are gone and the file is saved ,git needs to know the conflit is resolved 
+  if the markers are gone and the file is saved ,git needs to know the conflit is resolved
+
+
+
+               ETC/PASSWD ENTRY EXPLANATION
+ eg :
+     dev_alice:x:1004:1005::/home/dev_alice:/bin/bash 
+    1. dev_alice = the username
+    2. x =password is stored in etc/shadow
+    3. 1004 = userID
+    4. 1005 = groupID
+    5. (empty) = comment field
+    6. /home/dev_alice = home directory
+    7. /bin/bash = default login shell
+
+
